@@ -82,10 +82,10 @@
                     </td>
                 </tr>
                 <tr>
-                    <td>
+                    <td colspan="2">
                         <input type="checkbox" name="agree" required>
+                        ยินยอมให้เก็บข้อมูล
                     </td>
-                    <td>ยินยอมให้เก็บข้อมูล</td>
                 </tr>
                 <tr>
                     <td>

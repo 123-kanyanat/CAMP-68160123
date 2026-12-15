@@ -112,7 +112,7 @@
 
     <!-- Footer -->
     <footer>
-        <p>© 2026 My Profile | Made with 💗</p>
+        <p>© 2026 My Profile | Made with 💗.</p>
     </footer>
 
 </body>

@@ -27,10 +27,6 @@
 
         </div>
 
-        <div class="hero-image">
-            <img src="images/profile.jpg" alt="Profile">
-        </div>
-
     </section>
 
     <!-- About Section -->

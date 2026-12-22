@@ -1,119 +1,242 @@
 
 <!DOCTYPE html>
 <html lang="th">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>My Profile | Ploy</title>
+    <title>Workshop#HTML-FORM</title>
 
-    <link rel="stylesheet" href="css/style.css">
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        * {
+            font-family: 'Sarabun', sans-serif;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 30px 15px;
+            background: linear-gradient(135deg, #eee7ff, #f8efff);
+        }
+
+        .form-container {
+            background-color: white;
+            padding: 35px;
+            border-radius: 18px;
+            box-shadow: 0 5px 20px rgba(65, 4, 195, 0.12);
+            width: 550px;
+            max-width: 100%;
+        }
+
+        h1 {
+            text-align: center;
+            color: #7041c5;
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #999;
+            margin-bottom: 25px;
+        }
+
+        td {
+            padding: 10px !important;
+            vertical-align: middle;
+        }
+
+        td:first-child {
+            font-weight: 600;
+            color: #555;
+            white-space: nowrap;
+        }
+
+        input[type="text"],
+        input[type="date"],
+        input[type="file"],
+        textarea,
+        select {
+            width: 100%;
+            padding: 9px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            outline: none;
+            box-sizing: border-box;
+        }
+
+        input:focus,
+        textarea:focus,
+        select:focus {
+            border-color: #9875dc;
+            box-shadow: 0 0 5px rgba(112, 65, 197, 0.2);
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        .gender-option {
+            white-space: nowrap;
+        }
+
+        input[type="checkbox"],
+        input[type="radio"] {
+            accent-color: #7041c5;
+        }
+
+        .btn-reset {
+            background-color: #e9e4f2;
+            color: #604b83;
+            border: none;
+            padding: 9px 25px;
+            border-radius: 8px;
+        }
+
+        .btn-submit {
+            background-color: #7041c5;
+            color: white;
+            border: none;
+            padding: 9px 25px;
+            border-radius: 8px;
+        }
+
+        .btn-reset:hover {
+            background-color: #d9cdea;
+        }
+
+        .btn-submit:hover {
+            background-color: #542ca1;
+            color: white;
+        }
+
+        @media (max-width: 480px) {
+            .form-container {
+                padding: 20px 12px;
+            }
+
+            h1 {
+                font-size: 22px;
+            }
+
+            td {
+                padding: 7px !important;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
+    <div class="form-container">
 
-    <!-- Home Section -->
-    <section id="home" class="hero">
+        <form action="#" method="get">
 
-        <div class="hero-content">
-            <p class="welcome">WELCOME TO MY WEBSITE</p>
+            <h1>Workshop#HTML-FORM</h1>
 
-            <h1>สวัสดีค่ะ 👋</h1>
+            <table class="table table-borderless mb-0">
 
-        </div>
+                <tbody>
+                    <tr>
+                        <td>ชื่อ</td>
+                        <td>
+                            <input type="text" name="fname" placeholder="กรอกชื่อ">
+                        </td>
+                    </tr>
 
-        <div class="hero-image">
-            <img src="images/profile.jpg" alt="Profile">
-        </div>
+                    <tr>
+                        <td>สกุล</td>
+                        <td>
+                            <input type="text" name="lname" placeholder="กรอกนามสกุล">
+                        </td>
+                    </tr>
 
-    </section>
+                    <tr>
+                        <td>วัน/เดือน/ปีเกิด</td>
+                        <td>
+                            <input type="date" name="birthdate">
+                        </td>
+                    </tr>
 
-    <!-- About Section -->
-    <section id="about" class="section">
+                    <tr>
+                        <td>อายุ</td>
+                        <td>
+                            <input type="text" name="age" placeholder="กรอกอายุ">
+                        </td>
+                    </tr>
 
-        <div class="section-title">
-            <h2>About Me</h2>
-        </div>
+                    <tr>
+                        <td>เพศ</td>
+                        <td>
+                            <label class="gender-option">
+                                <input type="radio" name="gender" value="male"> ชาย
+                            </label>
 
-        <div class="about-card">
+                            <label class="gender-option ms-2">
+                                <input type="radio" name="gender" value="female"> หญิง
+                            </label>
+                        </td>
+                    </tr>
 
-            <div class="about-text">
-                <h3>ประวัติส่วนตัว</h3>
+                    <tr>
+                        <td>รูป</td>
+                        <td>
+                            <input type="file" name="photo">
+                        </td>
+                    </tr>
 
-            </div>
+                    <tr>
+                        <td>ที่อยู่</td>
+                        <td>
+                            <textarea name="address" rows="3" placeholder="กรอกที่อยู่"></textarea>
+                        </td>
+                    </tr>
 
-            <div class="about-info">
+                    <tr>
+                        <td>สีที่ชอบ</td>
+                        <td>
+                            <select name="color">
+                                <option value="red">แดง</option>
+                                <option value="blue">น้ำเงิน</option>
+                                <option value="green">เขียว</option>
+                            </select>
+                        </td>
+                    </tr>
 
-                <p><strong>ชื่อ:</strong> นางสาวกัญญาณัฐ สิงหา</p>
+                    <tr>
+                        <td colspan="2">
+                            <input type="checkbox" name="agree" required>
+                            ยินยอมให้เก็บข้อมูล
+                        </td>
+                    </tr>
 
-                <p><strong>ชื่อเล่น:</strong> พลอย</p>
+                    <tr>
+                        <td>
+                            <input type="reset" value="Reset" class="btn-reset">
+                        </td>
 
-                <p><strong>วันเกิด:</strong> 11/01/2007</p>
+                        <td>
+                            <input type="submit" value="Submit" class="btn-submit">
+                        </td>
+                    </tr>
 
-                <p><strong>อายุ:</strong> 19 ปี</p>
+                </tbody>
+            </table>
 
-                <p><strong>สาขา:</strong> วิศวกรรมซอฟต์แวร์</p>
+        </form>
 
-                <p><strong>งานอดิเรก:</strong> ถ่ายภาพ, ฟังเพลง, ดูซีรี่ย์</p>
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- Education Section -->
-    <section id="education" class="section education">
-
-        <div class="section-title">
-            <p>MY BACKGROUND</p>
-            <h2>Education</h2>
-        </div>
-
-        <div class="education-list">
-
-            <div class="education-card">
-
-                <div>
-                    <h3>ระดับประถมศึกษา</h3>
-                    <p>โรงเรียนอรวินวิทยา</p>
-                </div>
-
-            </div>
-
-            <div class="education-card">
-
-                <div>
-                    <h3>ระดับมัธยมศึกษา</h3>
-                    <p>โรงเรียนสวนกุหลาบวิทยาลัย ชลบุรี</p>
-                </div>
-
-            </div>
-
-            <div class="education-card">
-
-                <div class="edu-year">2025 - ปัจจุบัน</div>
-
-                <div>
-                    <h3>ระดับปริญญาตรี</h3>
-                    <p>มหาวิทยาลัยบูรพา / คณะวิทยาการสารสนเทศ / สาขาวิศวกรรมซอฟต์แวร์</p>
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <p>© 2026 My Profile | Made with 💗</p>
-    </footer>
+    </div>
 
 </body>
 </html>

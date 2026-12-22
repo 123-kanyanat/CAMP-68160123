@@ -16,17 +16,12 @@
 
 <body>
 
-
     <!-- Home Section -->
     <section id="home" class="hero">
 
         <div class="hero-content">
             <p class="welcome">WELCOME TO MY WEBSITE</p>
 
-        </div>
-
-        <div class="hero-image">
-            <img src="images/profile.jpg" alt="Profile">
         </div>
 
     </section>

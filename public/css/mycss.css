@@ -4,3 +4,9 @@ file: mycss.css
 h1 {
     color: red;
 }
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
